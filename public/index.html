@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#132129"><title>M7MD STRIKE · Sikka Relay</title><link rel="stylesheet" href="style.css"></head>
+<body><canvas id="world"></canvas><div id="shade"></div>
+<header id="topbar"><div class="brand"><i class="mark"></i><span>M7MD <b>STRIKE</b></span></div><div class="tools"><button id="lang" lang="ar">العربية</button><button id="settingsBtn" data-t="settings">Settings</button></div></header>
+<main id="home"><div class="tag"><i></i><span data-t="sector">DUBAI CREEK DISTRICT</span></div><h1 dir="ltr">M7MD<br><em>STRIKE</em></h1><p class="lead" data-t="intro">Take the relay. Hold the courtyard.</p>
+<div class="actions"><button class="primary" id="createBtn"><span data-t="create">Create private room</span><b aria-hidden="true">→</b></button><button id="joinBtn"><span data-t="join">Join with code</span><b>→</b></button><button class="training" id="trainBtn"><span class="tri">▷</span> <span data-t="training">Bot training</span></button></div>
+</main><footer id="mapfoot"><div><span class="beacon"></span><strong data-t="arena">SIKKA RELAY</strong><small data-t="map">Creekside arena</small></div><span class="coords" dir="ltr">25°12′ N &nbsp; 55°18′ E</span></footer>
+<section id="hud" hidden><div id="scores"><b id="scoreA">0</b><span id="clock">3:00</span><b id="scoreB">0</b></div><div id="perf"></div><div id="objective"></div><div id="reticle"></div><div id="marker" hidden>×</div><div id="meter"><span id="vitals"></span><span id="weapon"></span></div><div id="help"></div><button id="pauseBtn" aria-label="Menu">☰</button><div id="hurt"></div></section>
+<div id="veil" hidden><section id="panel" role="dialog" aria-modal="true" aria-labelledby="pTitle"><div class="panelhead"><div class="tiny">M7MD STRIKE</div><button id="close" aria-label="Close">×</button></div><h2 id="pTitle"></h2><div id="panelBody"></div></section></div>
+<div id="toast" role="status"></div><script type="module" src="client.js"></script></body></html>

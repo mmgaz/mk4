@@ -1,0 +1,5 @@
+run = "sh -c '(test -f node_modules/ws/package.json && test -f node_modules/three/package.json || npm ci --omit=dev --no-fund --no-audit) && exec npm start'"
+modules = ["nodejs-22"]
+[[ports]]
+localPort = 3000
+externalPort = 80

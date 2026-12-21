@@ -1,0 +1,9 @@
+{
+  "name": "m7md-strike",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {"start": "node server.js", "test": "node --test test/match.test.js"},
+  "dependencies": {"three": "0.165.0", "ws": "8.18.3"},
+  "devDependencies": {"esbuild": "0.25.12"}
+}
